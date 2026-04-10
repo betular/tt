@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>3D Elektrik Alan - Oklar ve Derinlik</title>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
+      
+      <a-marker preset="hiro">
+        
+        <a-sphere position="-1 0 0" radius="0.15" color="#FF0000">
+          <a-text value="+" align="center" position="0 0 0.2" scale="1 1 1"></a-text>
+        </a-sphere>
+
+        <a-sphere position="1 0 0" radius="0.15" color="#0000FF">
+          <a-text value="-" align="center" position="0 0 0.2" scale="1 1 1"></a-text>
+        </a-sphere>
+
+        <a-entity line="start: -0.85 0 0; end: 0.85 0 0; color: white"></a-entity>
+        <a-cone color="white" radius-bottom="0.04" height="0.1" position="0 0 0" rotation="0 0 -90"></a-cone>
+
+        <a-entity rotation="0 0 0">
+           <a-torus arc="180" radius="1" radius-tubular="0.005" color="#DDDDDD" position="0 0 0" rotation="0 0 0"></a-torus>
+           <a-cone color="white" radius-bottom="0.03" height="0.08" position="0 1 0" rotation="0 0 90"></a-cone>
+        </a-entity>
+
+        <a-entity rotation="45 0 0">
+           <a-torus arc="180" radius="1" radius-tubular="0.005" color="#DDDDDD" position="0 0 0"></a-torus>
+           <a-cone color="white" radius-bottom="0.03" height="0.08" position="0 1 0" rotation="0 0 90"></a-cone>
+        </a-entity>
+
+        <a-entity rotation="90 0 0">
+           <a-torus arc="180" radius="1" radius-tubular="0.005" color="#DDDDDD" position="0 0 0"></a-torus>
+           <a-cone color="white" radius-bottom="0.03" height="0.08" position="0 1 0" rotation="0 0 90"></a-cone>
+        </a-entity>
+
+        <a-entity rotation="135 0 0">
+           <a-torus arc="180" radius="1" radius-tubular="0.005" color="#DDDDDD" position="0 0 0"></a-torus>
+           <a-cone color="white" radius-bottom="0.03" height="0.08" position="0 1 0" rotation="0 0 90"></a-cone>
+        </a-entity>
+
+        <a-entity rotation="0 0 180">
+            <a-torus arc="180" radius="1" radius-tubular="0.005" color="#DDDDDD"></a-torus>
+            <a-cone color="white" radius-bottom="0.03" height="0.08" position="0 1 0" rotation="0 0 90"></a-cone>
+        </a-entity>
+
+      </a-marker>
+
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
